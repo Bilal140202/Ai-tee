@@ -94,7 +94,6 @@ export class PollinationsClient {
           return img;
         } catch (error) {
           console.error(`Failed to generate image for prompt: ${prompt}`, error);
-          onProgress?.(images.length, total);
           return null;
         }
       });

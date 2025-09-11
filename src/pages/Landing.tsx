@@ -15,7 +15,6 @@ import {
 } from "lucide-react";
 import { useNavigate } from "react-router";
 import { toast } from "sonner";
-import { downloadProjectZip } from "@/lib/siteDownload.ts";
 
 export default function Landing() {
   const navigate = useNavigate();
@@ -85,13 +84,6 @@ export default function Landing() {
                 <Github className="h-4 w-4 mr-2" />
                 Open Source
               </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => downloadProjectZip().catch(() => toast.error("Download failed"))}
-              >
-                Download Project
-              </Button>
               <Button onClick={() => navigate("/generator")}>
                 Get Started
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -145,16 +137,6 @@ export default function Landing() {
               >
                 Get Free API Key
                 <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-
-              <Button
-                variant="outline"
-                size="lg"
-                onClick={() => downloadProjectZip().catch(() => toast.error("Download failed"))}
-                className="text-lg px-8 py-6"
-              >
-                <Download className="mr-2 h-5 w-5" />
-                Download Full Project
               </Button>
             </div>
 
