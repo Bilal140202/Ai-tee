@@ -8,9 +8,9 @@ import { ModelSelector } from "@/components/ModelSelector";
 import { TopicInput } from "@/components/TopicInput";
 import { ProgressTracker } from "@/components/ProgressTracker";
 import { ImageGallery } from "@/components/ImageGallery";
-import { OpenRouterClient } from "@/lib/openrouter";
-import { PollinationsClient, GeneratedImage } from "@/lib/pollinations";
-import { downloadImagesAsZip } from "@/lib/zipDownload";
+import { OpenRouterClient } from "@/lib/openrouter.ts";
+import { PollinationsClient, GeneratedImage } from "@/lib/pollinations.ts";
+import { downloadImagesAsZip } from "@/lib/zipDownload.ts";
 import { FREE_MODELS } from "@/components/ModelSelector";
 
 interface ProgressStep {

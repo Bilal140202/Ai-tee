@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { PollinationsClient } from './pollinations';
+import { PollinationsClient } from './src/lib/pollinations';
 
 describe('PollinationsClient', () => {
   describe('generateBatch', () => {
